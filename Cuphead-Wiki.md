@@ -1,8 +1,3 @@
-Projeto Mobile
-Giovana & Lyuwan
-
-Este projeto consiste em uma wiki do jogo “Cuphead”. Há informações sobre a história, os personagens, o mapa, o site e as redes sociais disponíveis.
-
 Tela Inicial
 ![telainicial](https://github.com/GsTeti/Cuphead/assets/101645617/110571db-d2d4-4697-918f-c9edaa1b34f8)
 
